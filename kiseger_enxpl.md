@@ -144,13 +144,13 @@ This is a transitional line: two characters silently look at each other before t
 ### Translations
 
 ```text
-Literal: -"I, by the way, am unquestionably within my power not to be here." - went, (comma) wandered.
+Literal: -"I, by the way, unquestionably have the power not to be here." - went, (comma) wandered.
 Natural: -"I can definitely not be here," it said, wandering off. (The narration even comments on the comma.)
 ```
 
 ### Explanation
 
-The mouse claims it can simply not be there. The parenthetical “(comma)” commenting on punctuation is a meta-joke about the sentence’s grammar.
+The mouse says it has the power not to be there. The parenthetical “(comma)” commenting on punctuation is a meta-joke about the sentence’s grammar.
 
 ## Line 9
 
@@ -220,13 +220,13 @@ The girl asks for help because she is so ugly that Instagram itself catches fire
 ### Translations
 
 ```text
-Literal: -"Take a selfie! We’re going to the thingamajig; I’ll help you with that." - said the little mouse, who didn’t have a bucket xddddd he he he.
-Natural: -"Take a selfie! We’re going to the thingamajig—I’ll help you," said the little mouse, who didn’t have a bucket xddddd he he he.
+Literal: -"Don’t be afraid at all! We’re going to the thingamajig; I’ll help you with that." - said the little mouse, who didn’t have a bucket xddddd he he he.
+Natural: -"Don’t worry! We’re going to the thingamajig—I’ll help you," said the little mouse, who didn’t have a bucket xddddd he he he.
 ```
 
 ### Explanation
 
-The mouse offers to help with a selfie and mentions an unspecified “thingamajig.” The unfamiliar bucket motif returns with more “xdd” spelling.
+The mouse answers the girl’s selfie complaint with the reassuring phrase “Egyet se félj!” (“Don’t be afraid!”), then offers to help with an unspecified “thingamajig.” The bucket motif returns with more “xdd” spelling.
 
 ## Line 13
 
@@ -239,13 +239,13 @@ Ezt követően addig mentek a lábukkal, amíg el nem jutottak az Instagramhoz m
 ### Translations
 
 ```text
-Literal: After that, they went on foot until they finally reached Instagram itself. There stood before Instagram the great, proud American white-tailed eagle. It said the following:
-Natural: After that, they walked until they reached Instagram itself. A great, proud American white-tailed eagle stood in front of Instagram. It said:
+Literal: After that, they went on foot until they finally reached Instagram itself. There stood before Instagram the great, proud American bald eagle. It said the following:
+Natural: After that, they walked until they reached Instagram itself. A great, proud American bald eagle stood in front of Instagram. It said:
 ```
 
 ### Explanation
 
-The characters walk to Instagram itself. A proud American white-tailed eagle—“amerikai rétisas”—stands before it and delivers the next lines.
+The characters walk to Instagram itself. A proud American bald eagle—“amerikai rétisas”—stands before it and delivers the next lines.
 
 ## Line 14
 
@@ -372,13 +372,13 @@ The mouse says hello in an affected manner. The parenthetical again emphasizes i
 ### Translations
 
 ```text
-Literal: -"This woman is extremely something." - said the laser - So the war is ugly too, and microwaved kefir isn’t pretty either. But as for this woman, on a scale from ten to a good woman, she is really a strong ten. Well, look at who you’re dealing with." - said the laser, and suddenly turned into Baranya, where anything is possible.
-Natural: -"This woman is extremely something," said the laser. The war is ugly too, and microwaved kefir isn’t pretty either. But this woman? On a scale where ten means a good woman, she’s a solid ten. Look at who you’re dealing with," said the laser, which suddenly turned into Baranya, where anything is possible.
+Literal: -"This woman is extremely something." - said the laser - So the war is ugly too, and microwaved kefir isn’t pretty either. But as for this woman, on a scale from ten to an attractive woman, she is really a strong ten. Well, look at who you’re dealing with." - said the laser, and suddenly turned into Baranya, where anything is possible.
+Natural: -"This woman is extremely something," said the laser. The war is ugly too, and microwaved kefir isn’t pretty either. But this woman? On a scale from ten to an attractive woman, she’s a solid ten. Look at who you’re dealing with," said the laser, which suddenly turned into Baranya, where anything is possible.
 ```
 
 ### Explanation
 
-The laser calls the woman “extremely something,” says the war and microwaved kefir are ugly, and rates her as a strong ten. It then suddenly turns into Baranya, a Hungarian region, where anything is possible; the scale wording is deliberately nonsensical.
+The laser calls the woman “extremely something,” says the war and microwaved kefir are ugly, and rates her as a strong ten; “jó nő” is used idiomatically for an attractive woman. It then suddenly turns into Baranya, a Hungarian region, where anything is possible; the scale wording is deliberately nonsensical.
 
 ## Line 21
 
